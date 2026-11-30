@@ -19,9 +19,9 @@
     "api": "node packages/management-api/dist/index.js"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "prettier": "^3.9.10",
-    "turbo": "^2.11.10",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
+    "turbo": "^2.11.13",
     "typescript": "^7.0.2"
   },
   "engines": {
