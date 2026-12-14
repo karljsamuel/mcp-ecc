@@ -20,12 +20,12 @@
   },
   "dependencies": {
     "@mcp-ecc/core": "file:../../core",
-    "imapflow": "^2.11.0",
-    "mailparser": "^3.14.3",
-    "nodemailer": "^10.2.1"
+    "imapflow": "^2.12.2",
+    "mailparser": "^3.15.4",
+    "nodemailer": "^10.6.6"
   },
   "devDependencies": {
-    "@types/mailparser": "^3.4.4",
+    "@types/mailparser": "^3.10.0",
     "@types/node": "^26.6.6",
     "@types/nodemailer": "^8.0.2",
     "eslint": "^10.9.1",
